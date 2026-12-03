@@ -1,0 +1,14 @@
+body{
+    background-image: url("https://http2.mlstatic.com/D_NQ_NP_969423-MLB108378649935_032026-O.webp");
+    background-size: 50%;
+}
+h1{
+     background-color: rgba(122, 6, 6, 0.699);
+    text-align: center;
+}
+
+ p{
+     background-color: rgb(254, 254, 254);
+    text-align: center;
+    font-size: 250%;
+ }

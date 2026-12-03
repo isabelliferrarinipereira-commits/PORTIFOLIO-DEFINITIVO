@@ -1,0 +1,37 @@
+body{
+    background-image: url("https://hips.hearstapps.com/hmg-prod/images/f6ggka-67a4b1aa28d9f.jpg?crop=0.655xw:1.00xh;0.0612xw,0&resize=640:*");
+    background-size: 35%;
+}
+
+
+a p{
+   background-color: rgb(97, 5, 5);  
+   width: 20%;
+   padding: 15px 0;
+   text-align: center;
+   font-weight: bold;
+   text-decoration: none;
+   border-radius: 15px;
+   transition: 1s all;
+   cursor: pointer;
+   margin: 15px auto;
+
+}
+
+
+
+a p:hover{
+    background-color: rgb(48, 1, 1);
+    transform: scale(1.2);
+    text-decoration: none;
+}
+
+h1 {
+     text-align: center;
+     color: rgb(255, 255, 255);
+}
+
+
+body {
+  cursor: url("https://img.icons8.com/ios7/1200/cursor.jpg"), auto;
+}

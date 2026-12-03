@@ -1,0 +1,43 @@
+body{
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1aKk0rDILq3JfqX_x7Z9N-YPoKlF4WdTRDPrd8F6Jd4T_TC3K6alsdf0&s=10");
+    background-size: 25%;
+}
+
+button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 12px 25px;
+    background-color: rgb(179, 51, 47);
+    color: rgb(246, 246, 246);
+    text-decoration: none;
+    border-radius: 25px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+h1{
+     background-color: rgb(109, 4, 4);
+    text-align: center;
+}
+
+.botao-inicio { 
+    position: fixed; 
+    bottom: 20px; left: 20px;
+    padding: 12px 20px; 
+    background-color: rgb(26, 32, 9); color: bisque;
+    text-decoration: none; 
+    border-radius: 25px; 
+    font-size: 16px; 
+    font-weight: bold;
+    transition: 0.3s; }
+
+
+
+
+
+.botao-inicio:hover { 
+    background-color: rgb(40, 100, 100); 
+    transform: scale(1.05); }
+/* sitezinho dos código prismic 40 usos de hoover criativo 

@@ -1,0 +1,42 @@
+body{
+    background-image: url("https://img.quizur.com/f/img64824b3e814de5.35994890.jpg?lastEdited=1686260549");
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    justify-content: center; 
+    gap: 20px;
+    min-height: 100vh; 
+    margin: 0; 
+}
+
+button { 
+    padding: 12px 25px; 
+    background-color: rgb(53, 129, 102); 
+    color: rgb(236, 236, 236); 
+    border-radius: 25px; 
+    font-size: 18px; 
+    font-weight: bold; 
+    cursor: pointer; 
+}
+
+
+
+
+.botao-inicio { 
+    position: fixed; 
+    bottom: 20px; left: 20px;
+    padding: 12px 20px; 
+    background-color: rgb(96, 9, 9); color: rgb(250, 250, 249);
+    text-decoration: none; 
+    border-radius: 25px; 
+    font-size: 16px; 
+    font-weight: bold;
+    transition: 0.3s; }
+
+
+
+
+
+.botao-inicio:hover { 
+    background-color: rgb(40, 100, 100); 
+    transform: scale(1.05); }

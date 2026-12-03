@@ -1,0 +1,1 @@
+alert("Olá mundo cheio de seres insignificantes")
